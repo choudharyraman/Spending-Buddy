@@ -1,0 +1,341 @@
+@import url("https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Apple-Inspired Design System
+   Clean, minimal, sophisticated */
+
+@layer base {
+  :root {
+    /* Pure, clean backgrounds */
+    --background: 0 0% 98%;
+    --foreground: 0 0% 9%;
+
+    /* Cards with subtle warmth */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 9%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 9%;
+
+    /* Premium blue accent */
+    --primary: 211 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Subtle secondary */
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 32%;
+
+    /* Muted tones */
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 45%;
+
+    /* Accent - subtle highlight */
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 9%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders - barely there */
+    --border: 0 0% 91%;
+    --input: 0 0% 91%;
+    --ring: 211 100% 50%;
+
+    --radius: 1rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 9%;
+    --sidebar-primary: 211 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 0 0% 9%;
+    --sidebar-border: 0 0% 91%;
+    --sidebar-ring: 211 100% 50%;
+    --sidebar: 0 0% 100%;
+
+    /* Chart colors - harmonious palette */
+    --chart-1: 211 100% 50%;
+    --chart-2: 260 80% 60%;
+    --chart-3: 340 75% 55%;
+    --chart-4: 38 92% 50%;
+    --chart-5: 152 69% 40%;
+
+    /* Typography */
+    --font-sans: 'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-serif: 'Georgia', 'Times New Roman', serif;
+    --font-mono: 'SF Mono', 'Menlo', 'Monaco', monospace;
+
+    /* Premium shadows - soft and diffused */
+    --shadow-2xs: 0 1px 2px 0 hsl(0 0% 0% / 0.02);
+    --shadow-xs: 0 1px 3px 0 hsl(0 0% 0% / 0.03);
+    --shadow-sm: 0 2px 8px 0 hsl(0 0% 0% / 0.04);
+    --shadow-md: 0 4px 16px 0 hsl(0 0% 0% / 0.06);
+    --shadow-lg: 0 8px 32px 0 hsl(0 0% 0% / 0.08);
+    --shadow-xl: 0 16px 48px 0 hsl(0 0% 0% / 0.1);
+    --shadow-2xl: 0 24px 64px 0 hsl(0 0% 0% / 0.12);
+
+    /* Semantic colors */
+    --success: 152 69% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 9%;
+    --info: 211 100% 50%;
+    --info-foreground: 0 0% 100%;
+
+    /* Pattern confidence */
+    --confidence-strong: 152 69% 40%;
+    --confidence-emerging: 38 92% 50%;
+    --confidence-weak: 0 0% 70%;
+
+    /* Category colors - refined palette */
+    --category-food: 24 95% 53%;
+    --category-transport: 211 100% 50%;
+    --category-shopping: 280 65% 55%;
+    --category-entertainment: 340 75% 55%;
+    --category-bills: 220 14% 45%;
+    --category-health: 152 69% 40%;
+
+    /* Glass effect */
+    --glass-bg: hsl(0 0% 100% / 0.8);
+    --glass-border: hsl(0 0% 100% / 0.6);
+    
+    /* Premium gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(211 100% 50%), hsl(260 80% 60%));
+    --gradient-accent: linear-gradient(135deg, hsl(340 75% 55%), hsl(280 65% 55%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(0 0% 98%));
+    --gradient-mesh: radial-gradient(at 40% 20%, hsl(211 100% 95%) 0px, transparent 50%), 
+                     radial-gradient(at 80% 0%, hsl(260 80% 95%) 0px, transparent 50%),
+                     radial-gradient(at 0% 50%, hsl(340 75% 95%) 0px, transparent 50%);
+  }
+
+  .dark {
+    /* Nothing Phone inspired - Pure black with subtle warmth */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 98%;
+
+    /* Cards - slightly elevated from pure black */
+    --card: 0 0% 6%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Nothing Phone signature red accent */
+    --primary: 0 100% 64%;
+    --primary-foreground: 0 0% 0%;
+
+    /* Monochromatic secondary */
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 85%;
+
+    /* Muted - subtle grey tones */
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 50%;
+
+    /* Accent matches primary for cohesion */
+    --accent: 0 0% 12%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Subtle borders - barely visible */
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 0 100% 64%;
+
+    /* Sidebar - pure dark */
+    --sidebar-background: 0 0% 3%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 0 100% 64%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 0 100% 64%;
+    --sidebar: 0 0% 3%;
+
+    /* Chart colors - monochrome with red accent */
+    --chart-1: 0 100% 64%;
+    --chart-2: 0 0% 70%;
+    --chart-3: 0 0% 50%;
+    --chart-4: 0 0% 35%;
+    --chart-5: 0 0% 25%;
+
+    /* Deep shadows for depth */
+    --shadow-2xs: 0 1px 2px 0 hsl(0 0% 0% / 0.4);
+    --shadow-xs: 0 1px 3px 0 hsl(0 0% 0% / 0.5);
+    --shadow-sm: 0 2px 8px 0 hsl(0 0% 0% / 0.6);
+    --shadow-md: 0 4px 16px 0 hsl(0 0% 0% / 0.7);
+    --shadow-lg: 0 8px 32px 0 hsl(0 0% 0% / 0.8);
+    --shadow-xl: 0 16px 48px 0 hsl(0 0% 0% / 0.85);
+    --shadow-2xl: 0 24px 64px 0 hsl(0 0% 0% / 0.9);
+    
+    /* Glass morphism - dark and moody */
+    --glass-bg: hsl(0 0% 6% / 0.85);
+    --glass-border: hsl(0 0% 100% / 0.08);
+    
+    /* Minimal gradient mesh - subtle red glow */
+    --gradient-mesh: radial-gradient(at 50% 0%, hsl(0 100% 64% / 0.08) 0px, transparent 50%),
+                     radial-gradient(at 100% 50%, hsl(0 100% 64% / 0.04) 0px, transparent 50%),
+                     radial-gradient(at 0% 100%, hsl(0 100% 64% / 0.04) 0px, transparent 50%);
+    
+    /* Semantic colors - adjusted for dark mode */
+    --success: 142 71% 45%;
+    --warning: 38 92% 50%;
+    --info: 0 100% 64%;
+
+    /* Category colors - muted for dark mode */
+    --category-food: 24 80% 50%;
+    --category-transport: 0 100% 64%;
+    --category-shopping: 280 50% 55%;
+    --category-entertainment: 340 60% 55%;
+    --category-bills: 0 0% 55%;
+    --category-health: 142 60% 45%;
+    
+    /* Premium gradients - subtle red accents */
+    --gradient-primary: linear-gradient(135deg, hsl(0 100% 64%), hsl(0 80% 50%));
+    --gradient-accent: linear-gradient(135deg, hsl(0 0% 20%), hsl(0 0% 10%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 6%), hsl(0 0% 0%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "ss02", "cv01";
+  }
+}
+
+@layer utilities {
+  /* Glass morphism */
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid var(--glass-border);
+  }
+  
+  .glass-subtle {
+    background: hsl(var(--card) / 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Premium mesh gradient background */
+  .mesh-gradient {
+    background: var(--gradient-mesh);
+    background-color: hsl(var(--background));
+  }
+
+  /* Smooth scrolling */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Premium card hover */
+  .card-hover {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+                box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .card-hover:hover {
+    transform: translateY(-2px);
+  }
+  .card-hover:active {
+    transform: scale(0.98);
+  }
+
+  /* Text gradient */
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Shimmer animation */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      hsl(var(--muted)) 0%,
+      hsl(var(--card)) 50%,
+      hsl(var(--muted)) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+
+  @keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  /* Fade in animation */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { 
+      opacity: 0; 
+      transform: translateY(10px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+
+  /* Scale in */
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out;
+  }
+
+  @keyframes scaleIn {
+    from { 
+      opacity: 0; 
+      transform: scale(0.95); 
+    }
+    to { 
+      opacity: 1; 
+      transform: scale(1); 
+    }
+  }
+
+  /* Pulse glow */
+  .pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { 
+      box-shadow: 0 0 20px hsl(211 100% 50% / 0.3); 
+    }
+    50% { 
+      box-shadow: 0 0 40px hsl(211 100% 50% / 0.5); 
+    }
+  }
+}
+
+/* Safe area insets for mobile */
+@supports (padding: max(0px)) {
+  .safe-area-inset-bottom {
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  }
+  .safe-area-inset-top {
+    padding-top: max(0px, env(safe-area-inset-top));
+  }
+}
